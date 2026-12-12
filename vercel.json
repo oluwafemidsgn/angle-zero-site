@@ -2,8 +2,8 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "redirects": [
     {
-      "source": "/case-study-loveworld(.html)?",
-      "destination": "/events.html#loveworld",
+      "source": "/(about|services|events|contact|case-study-loveworld)(.html)?",
+      "destination": "/",
       "permanent": false
     }
   ],
