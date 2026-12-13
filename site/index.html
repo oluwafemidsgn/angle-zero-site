@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Angle Zero · Marketing for business events</title>
   <meta name="description" content="Angle Zero is a marketing agency for business events across Africa." />
-  <meta name="theme-color" content="#FFFFFF" />
+  <meta name="theme-color" content="#F6F2EE" />
   <meta property="og:title" content="Angle Zero · Marketing for business events" />
   <meta property="og:description" content="Angle Zero is a marketing agency for business events across Africa." />
   <link rel="icon" href="assets/brand/mark.svg" type="image/svg+xml" />
@@ -23,46 +23,51 @@
       --paper: #ffffff;
       --bone: #f6f2ee;
       --muted: #3d3a37;
-      --lime: #d5f465;
-      --pink: #f3b6d1;
-      --lavender: #d5ccfb;
-      --yellow: #f8dd4d;
+      --lime: #cdf545;
+      --pink: #feb3d2;
+      --lavender: #d6ccff;
+      --yellow: #fddb14;
       --serif: "Serrif Condensed", Georgia, serif;
       --sans: "Geist", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
       --pad: clamp(20px, 3vw, 48px);
     }
     *, *::before, *::after { box-sizing: border-box; }
     html { -webkit-text-size-adjust: 100%; }
-    body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--sans); -webkit-font-smoothing: antialiased; }
+    body { margin: 0; background: var(--bone); color: var(--ink); font-family: var(--sans); -webkit-font-smoothing: antialiased; }
     a { color: inherit; }
     h1, h2, p, ul { margin: 0; }
     ul { list-style: none; padding: 0; }
 
+    .announce {
+      background: var(--paper);
+      display: flex; justify-content: center; align-items: center; gap: 10px;
+      padding: 10px var(--pad);
+      font-size: 0.8125rem;
+      text-align: center;
+    }
+    .announce .tag { background: var(--lime); font-weight: 500; font-size: 0.75rem; padding: 3px 8px; border-radius: 3px; flex: none; }
+    .announce a { text-decoration: none; }
+    .announce a:hover { text-decoration: underline; text-underline-offset: 0.2em; }
+
     .page {
-      min-height: 100vh;
-      min-height: 100svh;
       max-width: 1680px;
       margin: 0 auto;
-      padding: var(--pad);
+      padding: clamp(20px, 2.6vw, 40px) var(--pad) var(--pad);
       display: grid;
-      grid-template-rows: auto 1fr auto;
-      gap: clamp(40px, 7vh, 96px);
+      grid-template-rows: auto auto auto;
+      gap: clamp(24px, 4vh, 48px);
+      min-height: calc(100svh - 40px);
+      align-content: space-between;
     }
 
-    header { display: flex; justify-content: space-between; align-items: flex-start; gap: 24px; }
-    h1 {
-      font-family: var(--serif);
-      font-weight: 500;
-      font-size: clamp(26px, calc(16px + 1.667vw), 48px);
-      line-height: 0.95;
-      letter-spacing: -0.01em;
-    }
+    header { display: flex; justify-content: space-between; align-items: center; gap: 24px; }
+    .logo { width: clamp(96px, 7vw, 124px); height: auto; display: block; }
     .email { font-size: 0.875rem; text-underline-offset: 0.2em; padding: 4px 0; }
     .email:hover { color: var(--muted); }
 
-    .services { align-self: center; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(8px, 0.8vw, 12px); }
+    .services { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(8px, 0.8vw, 12px); align-self: start; }
+    .card { aspect-ratio: 3 / 4; max-height: calc(100svh - 300px); min-height: 300px; }
     .card {
-      aspect-ratio: 1 / 1;
       border-radius: 3px;
       padding: clamp(16px, 1.4vw, 24px);
       display: flex;
@@ -74,17 +79,23 @@
     .card:nth-child(4) { background: var(--yellow); }
     .card h2 { font-family: var(--serif); font-weight: 500; font-size: clamp(26px, 2.3vw, 40px); line-height: 1; letter-spacing: -0.01em; }
     .card p { margin-top: 0.75em; font-size: clamp(0.75rem, 0.7rem + 0.2vw, 0.9375rem); }
-    .card svg { margin-top: auto; width: clamp(34px, 2.6vw, 44px); height: auto; }
+    .card svg { margin: auto 0 14%; width: 42%; max-width: 180px; height: auto; padding-left: 3%; }
 
     footer { display: flex; justify-content: space-between; align-items: flex-end; gap: 32px; }
-    .wordmark { width: min(46vw, 720px); height: auto; display: block; }
+    h1 {
+      font-family: var(--serif);
+      font-weight: 500;
+      font-size: clamp(26px, calc(16px + 1.667vw), 48px);
+      line-height: 0.95;
+      letter-spacing: -0.01em;
+    }
     .about { text-align: right; max-width: 34ch; font-size: clamp(0.8125rem, 0.75rem + 0.2vw, 0.9375rem); line-height: 1.45; position: relative; }
     .about a.name { text-underline-offset: 0.2em; }
     .record-btn {
-      margin-top: 1.6em;
+      margin-top: 1.2em;
       background: none;
       border: 0;
-      padding: 10px 0;
+      padding: 8px 0 0;
       font: inherit;
       font-weight: 600;
       font-size: 0.8125rem;
@@ -101,10 +112,11 @@
 
     .record {
       position: absolute;
+      z-index: 2;
       right: 0;
       bottom: calc(100% + 12px);
       width: min(340px, calc(100vw - 2 * var(--pad)));
-      background: var(--bone);
+      background: var(--paper);
       border-radius: 4px;
       box-shadow: 0 12px 40px rgba(0,0,0,0.14), 0 2px 6px rgba(0,0,0,0.06);
       padding: 12px 20px 18px;
@@ -130,23 +142,29 @@
     a:focus-visible, button:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
 
     @media (max-width: 900px) {
-      .page { grid-template-rows: auto auto auto; gap: 40px; }
+      .page { grid-template-rows: auto auto auto; gap: 32px; min-height: 0; }
       .services { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-      footer { flex-direction: column; align-items: stretch; gap: 32px; }
-      .wordmark { width: 100%; }
+      .card { aspect-ratio: 4 / 5; max-height: none; min-height: 0; }
+      footer { flex-direction: column; align-items: stretch; gap: 28px; }
       .about { text-align: left; max-width: none; }
       .record { left: 0; right: 0; width: auto; }
     }
     @media (max-width: 420px) {
-      .card { aspect-ratio: auto; min-height: 168px; }
+      .announce { font-size: 0.75rem; }
+      .card svg { width: 34%; }
     }
     @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
   </style>
 </head>
 <body>
+  <div class="announce">
+    <span class="tag">New</span>
+    <a href="mailto:hello@anglezero.co?subject=Sell%20out%20your%20event">Sell out your event — A marketing guide to getting people to your events <span aria-hidden="true">↗</span></a>
+  </div>
+
   <main class="page">
     <header>
-      <h1>Marketing for<br />business events</h1>
+      <img class="logo" src="assets/brand/wordmark.svg" alt="Angle Zero" width="124" height="34" />
       <a class="email" href="mailto:hello@anglezero.co">hello@anglezero.co</a>
     </header>
 
@@ -154,27 +172,27 @@
       <article class="card">
         <h2>Audience</h2>
         <p>Attendees, delegates, VIPs</p>
-        <svg viewBox="0 0 40 32" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="13" cy="9" r="6"/><circle cx="27" cy="9" r="6"/><path d="M2 31c0-6.6 4.9-11 11-11s11 4.4 11 11"/><path d="M19 20.8c2-.5 4.2-.8 8-.8 6.1 0 11 4.4 11 11"/></svg>
+        <svg viewBox="0 0 40 32" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="13" cy="9" r="6"/><circle cx="27" cy="9" r="6"/><path d="M2 31c0-6.6 4.9-11 11-11s11 4.4 11 11"/><path d="M19 20.8c2-.5 4.2-.8 8-.8 6.1 0 11 4.4 11 11"/></svg>
       </article>
       <article class="card">
         <h2>Campaigns</h2>
         <p>Paid, email, press, partnerships</p>
-        <svg viewBox="0 0 40 32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h6l10-8v24l-10-8H3z"/><path d="M25 11c2 1.6 3 3.2 3 5s-1 3.4-3 5"/><path d="M30 7c3.4 2.4 5 5.4 5 9s-1.6 6.6-5 9"/></svg>
+        <svg viewBox="0 0 40 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h6l10-8v24l-10-8H3z"/><path d="M25 11c2 1.6 3 3.2 3 5s-1 3.4-3 5"/><path d="M30 7c3.4 2.4 5 5.4 5 9s-1.6 6.6-5 9"/></svg>
       </article>
       <article class="card">
         <h2>Content</h2>
         <p>Branding, website, media plan</p>
-        <svg viewBox="0 0 40 32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="36" height="24" rx="1.5"/><path d="M17 11l8 5-8 5z"/></svg>
+        <svg viewBox="0 0 40 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="36" height="24" rx="1.5"/><path d="M17 11l8 5-8 5z"/></svg>
       </article>
       <article class="card">
         <h2>Registration</h2>
         <p>Check-in, data report</p>
-        <svg viewBox="0 0 40 32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" aria-hidden="true"><path d="M2 8h36v5a3 3 0 0 0 0 6v5H2v-5a3 3 0 0 0 0-6z"/><path d="M27 8v3M27 14.5v3M27 21v3"/></svg>
+        <svg viewBox="0 0 40 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M2 8h36v5a3 3 0 0 0 0 6v5H2v-5a3 3 0 0 0 0-6z"/><path d="M27 8v3M27 14.5v3M27 21v3"/></svg>
       </article>
     </section>
 
     <footer>
-      <img class="wordmark" src="assets/brand/wordmark.svg" alt="Angle Zero" width="720" height="196" />
+      <h1>Marketing for<br />business events</h1>
       <div class="about">
         <p><a class="name" href="https://www.linkedin.com/in/joshuer" target="_blank" rel="noopener">Joshua</a> founded Angle Zero. He partners with event and production teams to deliver audiences for business events across Africa.</p>
         <button class="record-btn" type="button" aria-expanded="false" aria-controls="record">
