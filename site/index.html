@@ -4,10 +4,10 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Angle Zero · Marketing for business events</title>
-  <meta name="description" content="Angle Zero is a marketing agency for business events across Africa." />
+  <meta name="description" content="Angle Zero fills conferences, forums, summits and roundtables with the right people, and runs the doors on the day." />
   <meta name="theme-color" content="#F6F2EE" />
   <meta property="og:title" content="Angle Zero · Marketing for business events" />
-  <meta property="og:description" content="Angle Zero is a marketing agency for business events across Africa." />
+  <meta property="og:description" content="Angle Zero fills conferences, forums, summits and roundtables with the right people, and runs the doors on the day." />
   <link rel="icon" href="assets/brand/mark.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -22,7 +22,7 @@
       --ink: #000000;
       --paper: #ffffff;
       --bone: #f6f2ee;
-      --muted: #3d3a37;
+      --muted: #5a5652;
       --lime: #cdf545;
       --pink: #feb3d2;
       --lavender: #d6ccff;
@@ -30,7 +30,8 @@
       --serif: "Serrif Condensed", Georgia, serif;
       --sans: "Geist", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
       --pad: clamp(20px, 3vw, 48px);
-      --card-pad: clamp(16px, 1.8vw, 28px);
+      --card-pad: clamp(16px, 1.6vw, 26px);
+      --gap: clamp(8px, 0.9vw, 14px);
     }
     *, *::before, *::after { box-sizing: border-box; }
     html { -webkit-text-size-adjust: 100%; }
@@ -51,102 +52,81 @@
     .announce a:hover { text-decoration: underline; text-underline-offset: 0.2em; }
 
     .page {
-      max-width: 1680px;
-      margin: 0 auto;
       width: 100%;
+      max-width: 1240px;
+      margin: 0 auto;
       flex: 1;
-      padding: var(--pad);
-      display: grid;
-      grid-template-rows: auto minmax(320px, 1fr) auto;
-      gap: var(--pad);
+      padding: clamp(24px, 2.6vw, 40px) var(--pad) clamp(32px, 3.4vw, 56px);
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      text-align: center;
     }
 
-    header { display: flex; justify-content: space-between; align-items: center; gap: 24px; }
-    .logo { width: clamp(104px, 10vw, 160px); height: auto; display: block; }
-    .email { font-size: 0.9375rem; text-underline-offset: 0.2em; padding: 4px 0; }
-    .email:hover { color: var(--muted); }
+    .logo { width: clamp(104px, 8.6vw, 140px); height: auto; display: block; }
 
-    .services { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(8px, 0.8vw, 12px); max-height: calc((min(100vw, 1680px) - 2 * var(--pad)) / 4 * 1.8); }
+    .intro { margin-top: clamp(32px, 3.6vw, 64px); }
+    .intro h1 { font-family: var(--serif); font-weight: 500; font-size: clamp(26px, calc(16px + 1.667vw), 48px); line-height: 1.05; letter-spacing: -0.01em; }
+    .intro p { margin: 0.9em auto 0; max-width: 44ch; font-size: clamp(0.875rem, 0.82rem + 0.2vw, 1rem); line-height: 1.45; }
+
+    .services {
+      margin-top: clamp(28px, 3vw, 48px);
+      width: 100%;
+      display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--gap);
+      text-align: left;
+    }
     .card {
       border-radius: 6px;
       padding: var(--card-pad);
-      display: flex;
-      flex-direction: column;
+      aspect-ratio: 1 / 0.84;
+      display: flex; flex-direction: column;
     }
     .card:nth-child(1) { background: var(--lime); }
     .card:nth-child(2) { background: var(--pink); }
     .card:nth-child(3) { background: var(--lavender); }
     .card:nth-child(4) { background: var(--yellow); }
-    .card h2 { font-family: var(--serif); font-weight: 500; font-size: clamp(26px, 2.3vw, 40px); line-height: 1; letter-spacing: -0.01em; }
-    .card p { margin-top: 0.75em; font-size: clamp(0.75rem, 0.7rem + 0.2vw, 0.9375rem); }
-    .card svg { flex: 1 1 0; min-height: 0; width: 100%; height: auto; margin-top: var(--card-pad); overflow: visible; }
-    .card svg * { vector-effect: non-scaling-stroke; stroke-width: clamp(1.5px, 0.16vw, 2.75px); }
+    .card h2 { font-family: var(--serif); font-weight: 500; font-size: clamp(24px, 2.2vw, 36px); line-height: 1; letter-spacing: -0.01em; }
+    .card p { margin-top: 0.75em; font-size: clamp(0.75rem, 0.7rem + 0.18vw, 0.875rem); }
+    .card svg { margin-top: auto; width: clamp(30px, 2.6vw, 42px); height: auto; overflow: visible; }
 
-    footer { display: flex; justify-content: space-between; align-items: flex-start; gap: 32px; }
-    .about { max-width: 38ch; font-size: clamp(0.875rem, 0.8rem + 0.2vw, 1rem); line-height: 1.45; }
-    .about a.name { text-underline-offset: 0.2em; }
-    .record-wrap { position: relative; flex: none; }
-    .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
-    .record-btn {
-      margin-top: 0;
-      background: none;
-      border: 0;
-      padding: 0 0 8px;
-      font: inherit;
-      font-weight: 600;
-      font-size: 0.9375rem;
-      letter-spacing: 0.04em;
-      text-transform: uppercase;
-      color: var(--ink);
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
+    .events {
+      margin-top: clamp(24px, 2.6vw, 40px);
+      display: flex; flex-wrap: wrap; justify-content: center; gap: var(--gap);
     }
-    .record-btn svg { width: 14px; height: 14px; transition: transform 0.2s ease; }
-    .record-btn[aria-expanded="true"] svg { transform: rotate(45deg); }
-
-    .record {
-      position: absolute;
-      z-index: 2;
-      right: 0;
-      bottom: calc(100% + 12px);
-      width: min(340px, calc(100vw - 2 * var(--pad)));
+    .events a {
+      display: inline-flex; align-items: center; justify-content: space-between; gap: clamp(24px, 3vw, 48px);
       background: var(--paper);
       border-radius: 4px;
-      box-shadow: 0 12px 40px rgba(0,0,0,0.14), 0 2px 6px rgba(0,0,0,0.06);
-      padding: 12px 20px 18px;
-      text-align: left;
-      opacity: 0;
-      transform: translateY(6px);
-      pointer-events: none;
-      transition: opacity 0.18s ease, transform 0.18s ease;
-    }
-    .record.open { opacity: 1; transform: none; pointer-events: auto; }
-    .record .close { display: block; margin-left: auto; background: none; border: 0; padding: 10px; margin-right: -10px; cursor: pointer; color: var(--ink); }
-    .record .close svg { width: 12px; height: 12px; display: block; }
-    .record ul { margin-top: 8px; }
-    .record a {
-      display: flex; justify-content: space-between; align-items: center;
-      padding: 9px 0; min-height: 40px;
+      padding: 14px 16px;
+      min-height: 48px;
       text-decoration: none; font-weight: 500; font-size: 0.9375rem; letter-spacing: 0.02em; text-transform: uppercase;
+      transition: background 0.15s ease;
     }
-    .record a svg { width: 14px; height: 14px; transition: transform 0.2s ease; }
-    .record a:hover svg, .record a:focus-visible svg { transform: translateX(3px); }
-    .record .note { margin-top: 12px; font-size: 0.75rem; color: var(--muted); line-height: 1.4; }
+    .events a:hover { background: #fbfaf8; }
+    .events svg { width: 12px; height: 12px; flex: none; transition: transform 0.2s ease; }
+    .events a:hover svg, .events a:focus-visible svg { transform: translate(2px, -2px); }
+    .events-note { margin-top: 12px; font-size: 0.75rem; color: var(--muted); }
 
-    a:focus-visible, button:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+    .about { margin-top: clamp(32px, 3.4vw, 56px); max-width: 36ch; font-size: clamp(0.875rem, 0.82rem + 0.2vw, 1rem); line-height: 1.45; }
+    .about a { text-underline-offset: 0.2em; }
+
+    .contact {
+      margin-top: clamp(20px, 2.2vw, 36px);
+      display: inline-flex; align-items: center; gap: 8px;
+      text-decoration: none; font-weight: 600; font-size: 0.9375rem; letter-spacing: 0.04em; text-transform: uppercase;
+      padding: 6px 0;
+    }
+    .contact svg { width: 12px; height: 12px; transition: transform 0.2s ease; }
+    .contact:hover svg, .contact:focus-visible svg { transform: translate(2px, -2px); }
+
+    a:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
 
     @media (max-width: 900px) {
-      .page { grid-template-rows: auto auto auto; align-content: start; }
-      .services { grid-template-columns: repeat(2, minmax(0, 1fr)); height: auto; max-height: none; }
-      .card { aspect-ratio: 4 / 5; }
-      footer { flex-direction: column; align-items: stretch; gap: 24px; }
-      .about { max-width: none; }
-      .record { left: 0; right: 0; width: auto; }
+      .services { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .card { aspect-ratio: 1 / 1.05; }
+      .events { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); width: 100%; }
     }
     @media (max-width: 420px) {
       .announce { font-size: 0.75rem; }
+      .events a { font-size: 0.75rem; padding: 14px 12px; gap: 8px; white-space: nowrap; }
     }
     @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
   </style>
@@ -158,85 +138,47 @@
   </div>
 
   <main class="page">
-    <header>
-      <img class="logo" src="assets/brand/wordmark.svg" alt="Angle Zero" width="124" height="34" />
-      <a class="email" href="mailto:hello@anglezero.co">hello@anglezero.co</a>
-    </header>
+    <img class="logo" src="assets/brand/wordmark.svg" alt="Angle Zero" width="124" height="34" />
+
+    <section class="intro">
+      <h1>Marketing for business events</h1>
+      <p>We fill conferences, forums, summits and roundtables with the right people, and run the doors on the day.</p>
+    </section>
 
     <section class="services" aria-label="Services">
       <article class="card">
         <h2>Audience</h2>
         <p>Attendees, delegates, VIPs</p>
-        <svg viewBox="0 0 40 32" preserveAspectRatio="xMidYMax meet" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true"><circle cx="13" cy="9" r="6"/><circle cx="27" cy="9" r="6"/><path d="M2 31a11 11 0 0 1 22 0"/><path d="M20 22.51A11 11 0 0 1 38 31"/></svg>
+        <svg viewBox="0 0 40 32" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="13" cy="9" r="6"/><circle cx="27" cy="9" r="6"/><path d="M2 31a11 11 0 0 1 22 0"/><path d="M20 22.51A11 11 0 0 1 38 31"/></svg>
       </article>
       <article class="card">
         <h2>Campaigns</h2>
         <p>Paid, email, press, partnerships</p>
-        <svg viewBox="0 0 40 32" preserveAspectRatio="xMidYMax meet" fill="none" stroke="currentColor" stroke-width="1" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h6l10-8v24l-10-8H3z"/><path d="M25 11c2 1.6 3 3.2 3 5s-1 3.4-3 5"/><path d="M30 7c3.4 2.4 5 5.4 5 9s-1.6 6.6-5 9"/></svg>
+        <svg viewBox="0 0 40 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h6l10-8v24l-10-8H3z"/><path d="M25 11c2 1.6 3 3.2 3 5s-1 3.4-3 5"/><path d="M30 7c3.4 2.4 5 5.4 5 9s-1.6 6.6-5 9"/></svg>
       </article>
       <article class="card">
         <h2>Content</h2>
         <p>Branding, website, media plan</p>
-        <svg viewBox="0 0 40 32" preserveAspectRatio="xMidYMax meet" fill="none" stroke="currentColor" stroke-width="1" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="36" height="24" rx="1.5"/><path d="M17 11l8 5-8 5z"/></svg>
+        <svg viewBox="0 0 40 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="36" height="24" rx="1.5"/><path d="M17 11l8 5-8 5z"/></svg>
       </article>
       <article class="card">
         <h2>Registration</h2>
         <p>Check-in, data report</p>
-        <svg viewBox="0 0 40 32" preserveAspectRatio="xMidYMax meet" fill="none" stroke="currentColor" stroke-width="1" stroke-linejoin="round" aria-hidden="true"><path d="M2 8h36v5a3 3 0 0 0 0 6v5H2v-5a3 3 0 0 0 0-6z"/><path d="M27 8v3M27 14.5v3M27 21v3"/></svg>
+        <svg viewBox="0 0 40 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M2 8h36v5a3 3 0 0 0 0 6v5H2v-5a3 3 0 0 0 0-6z"/><path d="M27 8v3M27 14.5v3M27 21v3"/></svg>
       </article>
     </section>
 
-    <footer>
-      <h1 class="sr-only">Angle Zero: marketing for business events</h1>
-      <div class="about">
-        <p><a class="name" href="https://www.linkedin.com/in/joshuer" target="_blank" rel="noopener">Joshua</a> founded Angle Zero. He partners with event and production teams to deliver audiences for business events across Africa.</p>
-      </div>
-      <div class="record-wrap">
-        <button class="record-btn" type="button" aria-expanded="false" aria-controls="record">
-          View track record
-          <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M3 9l6-6M4 3h5v5"/></svg>
-        </button>
-        <div class="record" id="record" role="dialog" aria-label="Track record" hidden>
-          <button class="close" type="button" aria-label="Close track record">
-            <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M2 2l8 8M10 2l-8 8"/></svg>
-          </button>
-          <ul>
-            <li><a href="https://www.ltifevent.com" target="_blank" rel="noopener">LTIF<svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M1 7h12M8 2l5 5-5 5"/></svg></a></li>
-            <li><a href="https://moonshot.techcabal.com/" target="_blank" rel="noopener">Moonshot<svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M1 7h12M8 2l5 5-5 5"/></svg></a></li>
-            <li><a href="https://nairalife.zikoko.com/" target="_blank" rel="noopener">Naira Life<svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M1 7h12M8 2l5 5-5 5"/></svg></a></li>
-            <li><a href="https://citizen.zikoko.com" target="_blank" rel="noopener">Citizen Townhall<svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M1 7h12M8 2l5 5-5 5"/></svg></a></li>
-          </ul>
-          <p class="note">Moonshot, Naira Life and Citizen Townhall were delivered in-house at TechCabal and Zikoko.</p>
-        </div>
-      </div>
-    </footer>
-  </main>
+    <nav class="events" aria-label="Events Joshua has worked on">
+      <a href="https://www.ltifevent.com" target="_blank" rel="noopener">LTIF<svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M3 9l6-6M4 3h5v5"/></svg></a>
+      <a href="https://moonshot.techcabal.com/" target="_blank" rel="noopener">Moonshot<svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M3 9l6-6M4 3h5v5"/></svg></a>
+      <a href="https://nairalife.zikoko.com/" target="_blank" rel="noopener">Naira Life<svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M3 9l6-6M4 3h5v5"/></svg></a>
+      <a href="https://citizen.zikoko.com" target="_blank" rel="noopener">Citizen Townhall<svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M3 9l6-6M4 3h5v5"/></svg></a>
+    </nav>
+    <p class="events-note">Moonshot, Naira Life and Citizen Townhall were delivered in-house at TechCabal and Zikoko.</p>
 
-  <script>
-    (function () {
-      var btn = document.querySelector('.record-btn');
-      var panel = document.getElementById('record');
-      var closeBtn = panel.querySelector('.close');
-      function setOpen(open) {
-        btn.setAttribute('aria-expanded', String(open));
-        if (open) {
-          panel.hidden = false;
-          requestAnimationFrame(function () { panel.classList.add('open'); });
-          panel.querySelector('a').focus({ preventScroll: true });
-        } else {
-          panel.classList.remove('open');
-          setTimeout(function () { if (!panel.classList.contains('open')) panel.hidden = true; }, 200);
-        }
-      }
-      btn.addEventListener('click', function () { setOpen(btn.getAttribute('aria-expanded') !== 'true'); });
-      closeBtn.addEventListener('click', function () { setOpen(false); btn.focus(); });
-      document.addEventListener('click', function (e) {
-        if (btn.getAttribute('aria-expanded') === 'true' && !panel.contains(e.target) && !btn.contains(e.target)) setOpen(false);
-      });
-      panel.addEventListener('keydown', function (e) {
-        if (e.key === 'Escape') { setOpen(false); btn.focus(); }
-      });
-    })();
-  </script>
+    <p class="about"><a href="https://www.linkedin.com/in/joshuer" target="_blank" rel="noopener">Joshua</a> founded Angle Zero. He partners with event and production teams to deliver audiences for business events across Africa.</p>
+
+    <a class="contact" href="mailto:hello@anglezero.co">Contact here<svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M3 9l6-6M4 3h5v5"/></svg></a>
+  </main>
 </body>
 </html>
