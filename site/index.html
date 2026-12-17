@@ -120,13 +120,27 @@
     a:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
 
     @media (max-width: 900px) {
-      .services { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-      .card { aspect-ratio: 1 / 1.05; }
-      .events { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); width: 100%; }
+      .intro h1 { font-size: clamp(38px, 11.2vw, 60px); line-height: 1; text-wrap: balance; }
+      .intro p { max-width: 38ch; }
+      .services {
+        display: flex; gap: 10px;
+        width: calc(100% + 2 * var(--pad));
+        margin-left: calc(-1 * var(--pad)); margin-right: calc(-1 * var(--pad));
+        padding: 0 var(--pad);
+        overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding: 0 var(--pad);
+        -webkit-overflow-scrolling: touch; scrollbar-width: none;
+      }
+      .services::-webkit-scrollbar { display: none; }
+      .card { flex: 0 0 86%; aspect-ratio: 1 / 0.86; scroll-snap-align: start; padding: 22px; }
+      .card h2 { font-size: 34px; }
+      .card p { font-size: 0.875rem; }
+      .card svg { width: 48px; }
+      .events { max-width: 340px; }
+      .events a { gap: 32px; }
     }
     @media (max-width: 420px) {
       .announce { font-size: 0.75rem; }
-      .events a { font-size: 0.75rem; padding: 14px 12px; gap: 8px; white-space: nowrap; }
+      .events a { font-size: 0.75rem; padding: 12px 12px; min-height: 40px; }
     }
     @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
   </style>
@@ -134,7 +148,7 @@
 <body>
   <div class="announce">
     <span class="tag">New</span>
-    <a href="mailto:hello@anglezero.co?subject=Sell%20out%20your%20event">Sell out your event — A marketing guide to getting people to your events <span aria-hidden="true">↗</span></a>
+    <a href="mailto:hello@anglezero.co?subject=Sell%20out%20your%20event">Event Marketing — A handbook on selling out business events <span aria-hidden="true">↗</span></a>
   </div>
 
   <main class="page">
