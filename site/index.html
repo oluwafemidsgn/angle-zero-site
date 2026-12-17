@@ -11,136 +11,135 @@
   <link rel="icon" href="assets/brand/mark.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;700&display=swap" rel="stylesheet" />
   <link rel="preload" href="assets/fonts/serrif-condensed-medium.woff2" as="font" type="font/woff2" crossorigin />
   <style>
     @font-face {
       font-family: "Serrif Condensed"; font-weight: 500; font-style: normal; font-display: swap;
       src: url("assets/fonts/serrif-condensed-medium.woff2") format("woff2");
     }
+    /* Values below are taken from the Figma file (Angle Zero Logo, Page 2: "Home" 1440 and "Mobile" 402). */
     :root {
-      --ink: #000000;
-      --paper: #ffffff;
+      --ink: #1e1e1e;
+      --white: #ffffff;
       --bone: #f6f2ee;
-      --muted: #5a5652;
       --lime: #cdf545;
       --pink: #feb3d2;
-      --lavender: #d6ccff;
-      --yellow: #fddb14;
+      --lilac: #d6ccff;
+      --sun: #fddb14;
       --serif: "Serrif Condensed", Georgia, serif;
       --sans: "Geist", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
-      --pad: clamp(20px, 3vw, 48px);
-      --card-pad: clamp(16px, 1.6vw, 26px);
-      --gap: clamp(8px, 0.9vw, 14px);
     }
     *, *::before, *::after { box-sizing: border-box; }
     html { -webkit-text-size-adjust: 100%; }
-    body { margin: 0; min-height: 100vh; min-height: 100svh; display: flex; flex-direction: column; background: var(--bone); color: var(--ink); font-family: var(--sans); -webkit-font-smoothing: antialiased; }
+    body { margin: 0; background: var(--bone); color: var(--ink); font-family: var(--sans); -webkit-font-smoothing: antialiased; }
     a { color: inherit; }
-    h1, h2, p, ul { margin: 0; }
-    ul { list-style: none; padding: 0; }
+    h1, h2, p { margin: 0; }
 
+    /* AZ/Announcement */
     .announce {
-      background: var(--paper);
+      background: var(--white);
       display: flex; justify-content: center; align-items: center; gap: 10px;
-      padding: 12px var(--pad);
-      font-size: 0.9375rem;
-      text-align: center;
+      padding: 10px 16px;
     }
-    .announce .tag { background: var(--lime); font-weight: 500; font-size: 0.8125rem; padding: 5px 10px; border-radius: 4px; flex: none; }
-    .announce a { text-decoration: none; }
+    .tag { background: var(--lime); padding: 6px 10px; border-radius: 4px; font-weight: 500; font-size: 14px; line-height: 1.4; flex: none; }
+    .announce a { font-size: 17px; line-height: 1.5; letter-spacing: -0.085px; text-decoration: none; }
     .announce a:hover { text-decoration: underline; text-underline-offset: 0.2em; }
 
-    .page {
-      width: 100%;
-      max-width: 1240px;
-      margin: 0 auto;
-      flex: 1;
-      padding: clamp(24px, 2.6vw, 40px) var(--pad) clamp(32px, 3.4vw, 56px);
-      display: flex; flex-direction: column; align-items: center; justify-content: center;
+    /* AZ/Nav */
+    .nav { display: flex; justify-content: center; padding: 24px 56px; }
+    .logo { display: block; width: 147.451px; height: 40.452px; }
+
+    /* Hero */
+    .hero {
+      display: flex; flex-direction: column; align-items: center; gap: 48px;
+      padding: 24px 56px 72px;
       text-align: center;
     }
+    .intro { display: flex; flex-direction: column; align-items: center; gap: 16px; }
+    .intro h1 { font-family: var(--serif); font-weight: 500; font-size: 48px; line-height: 1; letter-spacing: -1.92px; }
+    .intro p { width: 483px; max-width: 100%; font-size: 16px; line-height: 1.4; letter-spacing: -0.16px; }
 
-    .logo { width: clamp(104px, 8.6vw, 140px); height: auto; display: block; }
-
-    .intro { margin-top: clamp(32px, 3.6vw, 64px); }
-    .intro h1 { font-family: var(--serif); font-weight: 500; font-size: clamp(26px, calc(16px + 1.667vw), 48px); line-height: 1.05; letter-spacing: -0.01em; }
-    .intro p { margin: 0.9em auto 0; max-width: 44ch; font-size: clamp(0.875rem, 0.82rem + 0.2vw, 1rem); line-height: 1.45; }
-
-    .services {
-      margin-top: clamp(28px, 3vw, 48px);
-      width: 100%;
-      display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--gap);
-      text-align: left;
+    .tiles { display: flex; gap: 13.614px; width: 1129.939px; max-width: 100%; text-align: left; }
+    .tile {
+      container-type: inline-size;
+      flex: 1 0 0; min-width: 0;
+      aspect-ratio: 272.2745 / 280.6608;
+      border-radius: 6.807px;
+      overflow: hidden;
     }
-    .card {
-      border-radius: 6px;
-      padding: var(--card-pad);
-      aspect-ratio: 1 / 0.84;
-      display: flex; flex-direction: column;
-    }
-    .card:nth-child(1) { background: var(--lime); }
-    .card:nth-child(2) { background: var(--pink); }
-    .card:nth-child(3) { background: var(--lavender); }
-    .card:nth-child(4) { background: var(--yellow); }
-    .card h2 { font-family: var(--serif); font-weight: 500; font-size: clamp(24px, 2.2vw, 36px); line-height: 1; letter-spacing: -0.01em; }
-    .card p { margin-top: 0.75em; font-size: clamp(0.75rem, 0.7rem + 0.18vw, 0.875rem); }
-    .card svg { margin-top: auto; width: clamp(30px, 2.6vw, 42px); height: auto; overflow: visible; }
+    /* Inner sizes scale with the tile; at the design width of 272.27px they equal the Figma values exactly. */
+    .tile-in { height: 100%; display: flex; flex-direction: column; align-items: flex-start; gap: 4.375cqi; padding: 8.75cqi; }
+    .tile:nth-child(1) { background: var(--lime); }
+    .tile:nth-child(2) { background: var(--pink); }
+    .tile:nth-child(3) { background: var(--lilac); }
+    .tile:nth-child(4) { background: var(--sun); }
+    .tile h2 { font-family: var(--serif); font-weight: 500; font-size: 12.5cqi; line-height: 1.1; letter-spacing: -0.02em; white-space: nowrap; }
+    .tile p { font-size: 5.3127cqi; line-height: 1.5; letter-spacing: -0.005em; }
+    .tile img { display: block; width: 22.5cqi; height: 22.5cqi; margin-top: auto; }
 
-    .events {
-      margin-top: clamp(24px, 2.6vw, 40px);
-      display: flex; flex-wrap: wrap; justify-content: center; gap: var(--gap);
-    }
+    .events { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; }
     .events a {
-      display: inline-flex; align-items: center; justify-content: space-between; gap: clamp(24px, 3vw, 48px);
-      background: var(--paper);
-      border-radius: 4px;
-      padding: 14px 16px;
-      min-height: 48px;
-      text-decoration: none; font-weight: 500; font-size: 0.9375rem; letter-spacing: 0.02em; text-transform: uppercase;
-      transition: background 0.15s ease;
+      display: flex; align-items: center; justify-content: space-between;
+      width: 198px; height: 60px; padding: 0 24px;
+      background: var(--white); border-radius: 4px;
+      color: #000; text-decoration: none;
+      font-weight: 500; font-size: 20px; line-height: 1.4; letter-spacing: -0.2px; text-transform: uppercase; white-space: nowrap;
     }
-    .events a:hover { background: #fbfaf8; }
-    .events svg { width: 12px; height: 12px; flex: none; transition: transform 0.2s ease; }
-    .events a:hover svg, .events a:focus-visible svg { transform: translate(2px, -2px); }
-    .events-note { margin-top: 12px; font-size: 0.75rem; color: var(--muted); }
+    .events a.wide { width: 271px; }
+    .events .arr { display: flex; align-items: center; justify-content: center; width: 34.648px; height: 34.648px; flex: none; color: var(--ink); }
+    .events .arr span { display: block; transform: rotate(-45deg); font-weight: 400; font-size: 22px; line-height: 1.4; letter-spacing: -0.22px; transition: transform 0.2s ease; }
+    .events a:hover .arr span, .events a:focus-visible .arr span { transform: rotate(-45deg) translateX(3px); }
 
-    .about { margin-top: clamp(32px, 3.4vw, 56px); max-width: 36ch; font-size: clamp(0.875rem, 0.82rem + 0.2vw, 1rem); line-height: 1.45; }
+    .about { width: 510.518px; max-width: 100%; font-size: 16px; line-height: 1.4; letter-spacing: -0.16px; }
     .about a { text-underline-offset: 0.2em; }
 
     .contact {
-      margin-top: clamp(20px, 2.2vw, 36px);
-      display: inline-flex; align-items: center; gap: 8px;
-      text-decoration: none; font-weight: 600; font-size: 0.9375rem; letter-spacing: 0.04em; text-transform: uppercase;
-      padding: 6px 0;
+      display: inline-flex; align-items: center; gap: 16px;
+      font-weight: 700; font-size: 16px; line-height: 1.4; letter-spacing: -0.16px; text-transform: uppercase;
+      text-decoration: none;
     }
-    .contact svg { width: 12px; height: 12px; transition: transform 0.2s ease; }
-    .contact:hover svg, .contact:focus-visible svg { transform: translate(2px, -2px); }
+    .contact img { display: block; width: 10.938px; height: 10.952px; transition: transform 0.2s ease; }
+    .contact:hover img, .contact:focus-visible img { transform: translate(2px, -2px); }
 
     a:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
 
-    @media (max-width: 900px) {
-      .intro h1 { font-size: clamp(38px, 11.2vw, 60px); line-height: 1; text-wrap: balance; }
-      .intro p { max-width: 38ch; }
-      .services {
-        display: flex; gap: 10px;
-        width: calc(100% + 2 * var(--pad));
-        margin-left: calc(-1 * var(--pad)); margin-right: calc(-1 * var(--pad));
-        padding: 0 var(--pad);
-        overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding: 0 var(--pad);
+    /* Narrower laptops: the four tiles shrink together; event links wrap if needed. */
+    @media (max-width: 1100px) {
+      .hero { padding-left: 32px; padding-right: 32px; }
+    }
+
+    /* Mobile frame (402px) */
+    @media (max-width: 760px) {
+      .announce a { width: 184px; font-size: 12px; line-height: 1.2; letter-spacing: -0.06px; }
+
+      .nav { padding: 23.71px 16px 0; }
+      .logo { width: 87.319px; height: 23.955px; }
+
+      .hero { gap: 32px; padding: 32px 0 26px; }
+      .intro h1 { width: 312.059px; max-width: calc(100vw - 32px); }
+      .intro p { width: 312.059px; max-width: calc(100vw - 32px); font-size: 12px; letter-spacing: -0.12px; }
+
+      .tiles {
+        width: 100%; max-width: none;
+        padding: 0 42px;
+        overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding: 0 42px;
         -webkit-overflow-scrolling: touch; scrollbar-width: none;
       }
-      .services::-webkit-scrollbar { display: none; }
-      .card { flex: 0 0 86%; aspect-ratio: 1 / 0.86; scroll-snap-align: start; padding: 22px; }
-      .card h2 { font-size: 34px; }
-      .card p { font-size: 0.875rem; }
-      .card svg { width: 48px; }
-      .events { max-width: 340px; }
-      .events a { gap: 32px; }
-    }
-    @media (max-width: 420px) {
-      .announce { font-size: 0.75rem; }
-      .events a { font-size: 0.75rem; padding: 12px 12px; min-height: 40px; }
+      .tiles::-webkit-scrollbar { display: none; }
+      .tile { flex: 0 0 272.2745px; scroll-snap-align: start; }
+
+      .events { gap: 8px; width: 323.363px; max-width: calc(100vw - 32px); }
+      .events a {
+        width: 133.138px; height: 40.345px; padding: 0 16.138px; border-radius: 2.69px;
+        font-size: 12px; letter-spacing: -0.12px;
+      }
+      .events a.wide { width: 182.225px; order: 3; }
+      .events a.last { order: 4; }
+      .events .arr { width: 23.335px; height: 23.335px; }
+      .events .arr span { font-size: 14.793px; letter-spacing: -0.1479px; }
+
+      .about { width: 264.166px; font-size: 12px; letter-spacing: -0.12px; }
     }
     @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
   </style>
@@ -148,50 +147,52 @@
 <body>
   <div class="announce">
     <span class="tag">New</span>
-    <a href="mailto:hello@anglezero.co?subject=Sell%20out%20your%20event">Event Marketing — A handbook on selling out business events <span aria-hidden="true">↗</span></a>
+    <a href="mailto:hello@anglezero.co?subject=Event%20Marketing%20handbook">Event Marketing — A handbook on selling out business events ↗</a>
   </div>
 
-  <main class="page">
-    <img class="logo" src="assets/brand/wordmark.svg" alt="Angle Zero" width="124" height="34" />
+  <header class="nav">
+    <img class="logo" src="assets/brand/wordmark.svg" alt="Angle Zero" width="147" height="40" />
+  </header>
 
+  <main class="hero">
     <section class="intro">
       <h1>Marketing for business events</h1>
-      <p>We fill conferences, forums, summits and roundtables with the right people, and run the doors on the day.</p>
+      <p>We fill conferences, forums, summits and roundtables with the right people and run the doors on the day.</p>
     </section>
 
-    <section class="services" aria-label="Services">
-      <article class="card">
+    <section class="tiles" aria-label="Services">
+      <article class="tile"><div class="tile-in">
         <h2>Audience</h2>
         <p>Attendees, delegates, VIPs</p>
-        <svg viewBox="0 0 40 32" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="13" cy="9" r="6"/><circle cx="27" cy="9" r="6"/><path d="M2 31a11 11 0 0 1 22 0"/><path d="M20 22.51A11 11 0 0 1 38 31"/></svg>
-      </article>
-      <article class="card">
+        <img src="assets/icons/audience.svg" alt="" width="62" height="62" />
+      </div></article>
+      <article class="tile"><div class="tile-in">
         <h2>Campaigns</h2>
         <p>Paid, email, press, partnerships</p>
-        <svg viewBox="0 0 40 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h6l10-8v24l-10-8H3z"/><path d="M25 11c2 1.6 3 3.2 3 5s-1 3.4-3 5"/><path d="M30 7c3.4 2.4 5 5.4 5 9s-1.6 6.6-5 9"/></svg>
-      </article>
-      <article class="card">
+        <img src="assets/icons/campaigns.svg" alt="" width="62" height="62" />
+      </div></article>
+      <article class="tile"><div class="tile-in">
         <h2>Content</h2>
         <p>Branding, website, media plan</p>
-        <svg viewBox="0 0 40 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="36" height="24" rx="1.5"/><path d="M17 11l8 5-8 5z"/></svg>
-      </article>
-      <article class="card">
+        <img src="assets/icons/content.svg" alt="" width="62" height="62" />
+      </div></article>
+      <article class="tile"><div class="tile-in">
         <h2>Registration</h2>
         <p>Check-in, data report</p>
-        <svg viewBox="0 0 40 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M2 8h36v5a3 3 0 0 0 0 6v5H2v-5a3 3 0 0 0 0-6z"/><path d="M27 8v3M27 14.5v3M27 21v3"/></svg>
-      </article>
+        <img src="assets/icons/registration.svg" alt="" width="62" height="62" />
+      </div></article>
     </section>
 
     <nav class="events" aria-label="Events Joshua has worked on">
-      <a href="https://www.ltifevent.com" target="_blank" rel="noopener">LTIF<svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M3 9l6-6M4 3h5v5"/></svg></a>
-      <a href="https://moonshot.techcabal.com/" target="_blank" rel="noopener">Moonshot<svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M3 9l6-6M4 3h5v5"/></svg></a>
-      <a href="https://nairalife.zikoko.com/" target="_blank" rel="noopener">Naira Life<svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M3 9l6-6M4 3h5v5"/></svg></a>
-      <a href="https://citizen.zikoko.com" target="_blank" rel="noopener">Citizen Townhall<svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M3 9l6-6M4 3h5v5"/></svg></a>
+      <a href="https://www.ltifevent.com" target="_blank" rel="noopener">LTIF<span class="arr" aria-hidden="true"><span>→</span></span></a>
+      <a href="https://moonshot.techcabal.com/" target="_blank" rel="noopener">Moonshot<span class="arr" aria-hidden="true"><span>→</span></span></a>
+      <a class="last" href="https://nairalife.zikoko.com/" target="_blank" rel="noopener">Naira Life<span class="arr" aria-hidden="true"><span>→</span></span></a>
+      <a class="wide" href="https://citizen.zikoko.com" target="_blank" rel="noopener">Citizen Townhall<span class="arr" aria-hidden="true"><span>→</span></span></a>
     </nav>
 
     <p class="about"><a href="https://www.linkedin.com/in/joshuer" target="_blank" rel="noopener">Joshua</a> founded Angle Zero. He partners with event and production teams to deliver audiences for business events across Africa.</p>
 
-    <a class="contact" href="mailto:hello@anglezero.co">Contact here<svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M3 9l6-6M4 3h5v5"/></svg></a>
+    <a class="contact" href="mailto:hello@anglezero.co">Contact here<img src="assets/icons/arrow.svg" alt="" width="11" height="11" /></a>
   </main>
 </body>
 </html>
