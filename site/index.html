@@ -44,6 +44,8 @@
     }
     .tag { background: var(--lime); padding: 6px 10px; border-radius: 4px; font-weight: 500; font-size: 14px; line-height: 1.4; flex: none; }
     .announce a { font-size: 17px; line-height: 1.5; letter-spacing: -0.085px; text-decoration: none; }
+    .nw { white-space: nowrap; }
+    .ban-arr { display: inline-block; width: 10px; height: 10px; margin-left: 5px; vertical-align: 0.05em; }
     .announce a:hover { text-decoration: underline; text-underline-offset: 0.2em; }
 
     /* AZ/Nav */
@@ -87,9 +89,8 @@
       font-weight: 500; font-size: 20px; line-height: 1.4; letter-spacing: -0.2px; text-transform: uppercase; white-space: nowrap;
     }
     .events a.wide { width: 271px; }
-    .events .arr { display: flex; align-items: center; justify-content: center; width: 34.648px; height: 34.648px; flex: none; color: var(--ink); }
-    .events .arr span { display: block; transform: rotate(-45deg); font-weight: 400; font-size: 22px; line-height: 1.4; letter-spacing: -0.22px; transition: transform 0.2s ease; }
-    .events a:hover .arr span, .events a:focus-visible .arr span { transform: rotate(-45deg) translateX(3px); }
+    .events .arr { display: block; width: 13px; height: 13px; flex: none; transition: transform 0.2s ease; }
+    .events a:hover .arr, .events a:focus-visible .arr { transform: translate(2px, -2px); }
 
     .about { width: 510.518px; max-width: 100%; font-size: 16px; line-height: 1.4; letter-spacing: -0.16px; }
     .about a { text-underline-offset: 0.2em; }
@@ -111,6 +112,7 @@
 
     /* Mobile frame (402px) */
     @media (max-width: 760px) {
+      .ban-arr { width: 7.5px; height: 7.5px; margin-left: 4px; }
       .announce a { width: 184px; font-size: 12px; line-height: 1.2; letter-spacing: -0.06px; }
 
       .nav { padding: 23.71px 16px 0; }
@@ -136,8 +138,7 @@
       }
       .events a.wide { width: 182.225px; order: 3; }
       .events a.last { order: 4; }
-      .events .arr { width: 23.335px; height: 23.335px; }
-      .events .arr span { font-size: 14.793px; letter-spacing: -0.1479px; }
+      .events .arr { width: 9px; height: 9px; }
 
       .about { width: 264.166px; font-size: 12px; letter-spacing: -0.12px; }
     }
@@ -147,7 +148,7 @@
 <body>
   <div class="announce">
     <span class="tag">New</span>
-    <a href="mailto:hello@anglezero.co?subject=Event%20Marketing%20handbook">Event Marketing — A handbook on selling out business events ↗</a>
+    <a href="mailto:hello@anglezero.co?subject=Event%20Marketing%20handbook">Event Marketing — A handbook on selling out business <span class="nw">events<img class="ban-arr" src="assets/icons/arrow.svg" alt="" width="11" height="11" /></span></a>
   </div>
 
   <header class="nav">
@@ -184,10 +185,10 @@
     </section>
 
     <nav class="events" aria-label="Events Joshua has worked on">
-      <a href="https://www.ltifevent.com" target="_blank" rel="noopener">LTIF<span class="arr" aria-hidden="true"><span>→</span></span></a>
-      <a href="https://moonshot.techcabal.com/" target="_blank" rel="noopener">Moonshot<span class="arr" aria-hidden="true"><span>→</span></span></a>
-      <a class="last" href="https://nairalife.zikoko.com/" target="_blank" rel="noopener">Naira Life<span class="arr" aria-hidden="true"><span>→</span></span></a>
-      <a class="wide" href="https://citizen.zikoko.com" target="_blank" rel="noopener">Citizen Townhall<span class="arr" aria-hidden="true"><span>→</span></span></a>
+      <a href="https://www.ltifevent.com" target="_blank" rel="noopener">LTIF<img class="arr" src="assets/icons/arrow.svg" alt="" width="11" height="11" /></a>
+      <a href="https://moonshot.techcabal.com/" target="_blank" rel="noopener">Moonshot<img class="arr" src="assets/icons/arrow.svg" alt="" width="11" height="11" /></a>
+      <a class="last" href="https://nairalife.zikoko.com/" target="_blank" rel="noopener">Naira Life<img class="arr" src="assets/icons/arrow.svg" alt="" width="11" height="11" /></a>
+      <a class="wide" href="https://citizen.zikoko.com" target="_blank" rel="noopener">Citizen Townhall<img class="arr" src="assets/icons/arrow.svg" alt="" width="11" height="11" /></a>
     </nav>
 
     <p class="about"><a href="https://www.linkedin.com/in/joshuer" target="_blank" rel="noopener">Joshua</a> founded Angle Zero. He partners with event and production teams to deliver audiences for business events across Africa.</p>
