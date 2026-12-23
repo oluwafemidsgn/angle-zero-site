@@ -3,213 +3,301 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Angle Zero · Marketing for business events</title>
-  <meta name="description" content="Angle Zero fills conferences, forums, summits and roundtables across Africa with the right people and runs the doors on the day." />
+  <title>Angle Zero — Event marketing for business events in Africa</title>
+  <meta name="description" content="Angle Zero is the event marketing practice of Joshua Adesegun. We fill conferences, forums, summits and roundtables with the people they were built for. Event marketing for business events across Africa." />
   <meta name="theme-color" content="#F6F2EE" />
-  <meta property="og:title" content="Angle Zero · Marketing for business events" />
-  <meta property="og:description" content="Angle Zero fills conferences, forums, summits and roundtables across Africa with the right people and runs the doors on the day." />
-  <meta property="og:image" content="assets/img/r/loveworld-1200.jpg" />
   <link rel="icon" href="assets/brand/mark.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500&display=swap" rel="stylesheet" />
-  <link rel="preload" href="assets/fonts/serrif-condensed-medium.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="styles.css?v=14" />
-  <script>document.documentElement.classList.add("js");try{if(sessionStorage.getItem("az-pt")==="1"&&!matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("pt-arriving")}catch(e){}</script>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400..700&family=TASA+Orbiter:wght@400..700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
 
-  <div class="announce">
-    <span class="tag tag--audience">New</span>
-    <a href="contact.html">Sell out your event — A marketing guide to getting people to your events <span aria-hidden="true">↗</span></a>
-  </div>
-
-  <header class="nav" data-nav>
-    <div class="nav__inner">
-      <a class="nav__logo" href="index.html"><img src="assets/brand/wordmark.svg" alt="Angle Zero home" width="147" height="40" /></a>
-      <nav aria-label="Main"><ul class="nav__links"><li><a href="index.html" aria-current="page">Home</a></li><li><a href="services.html">Services</a></li><li><a href="about.html">About</a></li><li><a href="events.html">Events</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
-      <a class="btn btn--primary nav__cta" href="contact.html">Market your event</a>
-      <button class="nav__toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu" data-menu-toggle><span></span><span></span></button>
-    </div>
+  <!-- Nav -->
+  <header class="nav" id="top">
+    <a class="nav__logo" href="#top" aria-label="Angle Zero home">
+      <img class="nav__mark" src="assets/brand/mark.svg" alt="" width="54" height="53" />
+      <img class="nav__wordmark" src="assets/brand/wordmark.svg" alt="Angle Zero" width="154" height="36" />
+    </a>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu">
+      <span class="nav__toggle-bar"></span><span class="nav__toggle-bar"></span>
+      <span class="sr-only">Menu</span>
+    </button>
+    <nav class="nav__menu" id="nav-menu" aria-label="Main">
+      <ul class="nav__links">
+        <li><a href="#top">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#leadership">About</a></li>
+        <li><a href="#work">Events</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a class="btn btn--magenta nav__cta" href="#contact">Market Your Event</a>
+    </nav>
   </header>
-  <div class="menu" id="menu" data-menu inert>
-    <nav class="menu__links" aria-label="Mobile"><a href="index.html" aria-current="page">Home</a><a href="services.html">Services</a><a href="about.html">About</a><a href="events.html">Events</a><a href="contact.html">Contact</a></nav>
-    <a class="btn btn--primary" href="contact.html">Market your event</a>
-  </div>
 
   <main id="main">
-
-    <section class="home-hero wrap" aria-labelledby="hero-title">
-      <h1 class="t-display-xl" id="hero-title">Marketing for<br class="br-d" /> business events</h1>
-      <p class="t-body-l t-lead">Angle Zero is the event marketing practice of Joshua Adesegun. We fill conferences, forums, summits and roundtables with the right people, and run the doors on the day.</p>
-      <div class="btn-row btn-row--center">
-        <a class="btn btn--secondary" href="events.html">See our work</a>
-        <a class="btn btn--primary" href="contact.html">Plan your event</a>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero__copy">
+        <p class="eyebrow">Event marketing for business events · Africa</p>
+        <h1 class="hero__title">The right room.</h1>
+        <p class="hero__lede">Angle Zero is the event marketing practice of Joshua Adesegun. We fill conferences, forums, summits and roundtables with the people they were built for. We plan, launch and run the full marketing workstream for event producers, conference organisers and corporate teams.</p>
+        <div class="btn-group">
+          <a class="btn btn--plum" href="#contact">Plan your next event with us</a>
+          <a class="btn-circle btn-circle--magenta" href="#contact" aria-label="Plan your next event with us">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" /></svg>
+          </a>
+        </div>
+      </div>
+      <div class="hero__ovals">
+        <img class="oval hero__oval" data-slot="0" src="assets/img/hero-networking.jpg" alt="Two delegates shaking hands while networking at a business forum" />
+        <img class="oval hero__oval" data-slot="1" src="assets/img/hero-registration.jpg" alt="An attendee collecting a name badge at the registration desk" />
+        <img class="oval hero__oval" data-slot="2" src="assets/img/hero-hall.jpg" alt="A packed conference hall facing a speaker on stage" />
+        <img class="oval hero__oval" data-slot="3" src="assets/img/hero-speaker.jpg" alt="A speaker addressing a finance summit" />
+        <img class="oval hero__oval" data-slot="4" src="assets/img/hero-applause.jpg" alt="Delegates applauding at a business summit" />
       </div>
     </section>
-    <div class="comp home-visual" data-comp>
-      <div class="comp__stage">
-        <div class="hv-block" data-pop></div>
-        <div class="hv-woman photo" data-pop data-parallax="-0.04"><picture><source type="image/webp" srcset="assets/img/r/stock-delegate-480.webp 480w, assets/img/r/stock-delegate-800.webp 800w, assets/img/r/stock-delegate-1200.webp 1200w" sizes="(max-width: 720px) 50vw, min(27vw, 380px)" /><img src="assets/img/r/stock-delegate-1200.jpg" alt="Delegate wearing a conference lanyard, listening during a session" width="380" height="470" decoding="async" /></picture></div>
-        <div class="hv-hall stamp-shadow" data-pop data-parallax="0.06"><div class="stamp stamp--fine"><picture><source type="image/webp" srcset="assets/img/r/stock-auditorium-480.webp 480w, assets/img/r/stock-auditorium-800.webp 800w, assets/img/r/stock-auditorium-1200.webp 1200w" sizes="min(17vw, 242px)" /><img src="assets/img/r/stock-auditorium-1200.jpg" alt="Guest watching a speaker on stage in a full auditorium" width="229" height="169" loading="lazy" decoding="async" /></picture></div></div>
-        <div class="hv-man stamp-shadow" data-pop data-parallax="0.08"><div class="stamp"><picture><source type="image/webp" srcset="assets/img/r/stock-attendee-480.webp 480w, assets/img/r/stock-attendee-800.webp 800w, assets/img/r/stock-attendee-1079.webp 1079w" sizes="(max-width: 720px) 25vw, min(14vw, 200px)" /><img src="assets/img/r/stock-attendee-1079.jpg" alt="Attendee in a suit seated in the audience at a conference" width="176" height="226" decoding="async" /></picture></div></div>
-        <div class="hv-postmark" data-pop><svg class="postmark" viewBox="0 0 330 150" fill="none" aria-hidden="true">
-            <line x1="127" y1="51" x2="327" y2="51" stroke="#1E1E1E" stroke-width="2"/><line x1="131" y1="63" x2="331" y2="63" stroke="#1E1E1E" stroke-width="2"/>
-            <line x1="132" y1="75" x2="332" y2="75" stroke="#1E1E1E" stroke-width="2"/><line x1="131" y1="87" x2="331" y2="87" stroke="#1E1E1E" stroke-width="2"/>
-            <circle cx="75" cy="75" r="74" stroke="#1E1E1E" stroke-width="1.5" fill="#F6F2EE" fill-opacity="0"/>
-            <circle cx="75" cy="75" r="57" stroke="#1E1E1E" stroke-width="1.5"/>
-            <text x="75" y="72" text-anchor="middle" fill="#1E1E1E">Accra</text><text x="75" y="92" text-anchor="middle" fill="#1E1E1E">2026</text>
-          </svg></div>
-        <div class="hv-proof-a proof proof--cream" data-pop><p class="t-caption">Attendees, 2025</p><p class="proof__figure" data-count="1700" data-suffix="+">1,700+</p><p class="t-body">Loveworld Trade &amp; Investment Forum</p></div>
-        <div class="hv-pill pill-lime" data-pop>Forum · 92% experience rating</div>
-        <div class="hv-proof-b proof" data-pop><p class="t-caption">Attendees, 2026</p><p class="proof__figure" data-count="7000" data-suffix="+">7,000+</p><p class="t-body">Moonshot by TechCabal</p></div>
-      </div>
-    </div>
 
-    <section class="brands bg-white" aria-labelledby="brands-title">
-      <h2 class="t-heading" id="brands-title">Brands and partners</h2>
-      <ul>
-        <li style="color:var(--ink)">Clients</li><li>Loveworld</li><li>Element 8</li><li>TuneUp Productions</li><li style="color:var(--ink)">In-house</li><li>TechCabal</li><li>Zikoko</li><li style="color:var(--ink)">Media partners</li><li>Pulse Ghana</li><li>Arise TV</li><li>Punch</li><li>BusinessDay</li>
+    <!-- Numbers -->
+    <section class="numbers" aria-labelledby="numbers-label">
+      <p class="eyebrow" id="numbers-label">Our numbers</p>
+      <dl class="numbers__grid">
+        <div class="stat"><dt class="stat__value" data-count>23,000+</dt><dd class="stat__label">Attendees</dd></div>
+        <div class="stat"><dt class="stat__value" data-count>13+</dt><dd class="stat__label">Business events since 2023</dd></div>
+        <div class="stat"><dt class="stat__value" data-count>4</dt><dd class="stat__label">African cities</dd></div>
+        <div class="stat"><dt class="stat__value" data-count>50+</dt><dd class="stat__label">Media partners</dd></div>
+      </dl>
+      <p class="footnote numbers__note">Cumulative across campaigns Joshua led or delivered between 2023 and 2026, as an independent consultant and in-house.</p>
+    </section>
+
+    <!-- Event types -->
+    <section class="types" aria-label="Event types">
+      <div class="types__stage">
+        <h2 class="sr-only">Forums, conferences and town halls for tech, finance and trade audiences.</h2>
+        <svg class="types__arc" aria-hidden="true">
+          <path id="types-arc-path" fill="none" />
+          <text><textPath href="#types-arc-path" startOffset="50%" text-anchor="middle">Forums, Conferences And Town Halls For Tech, Finance And Trade Audiences.</textPath></text>
+        </svg>
+        <div class="oval types__oval">
+          <video class="types__video" src="assets/video/forums.mp4" poster="assets/video/forums-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="A speaker in a suit on a conference stage under stage lights"></video>
+        </div>
+      </div>
+      <p class="footnote types__note">Each project lists what we were responsible for. Results are shown only where they are on record and cleared for publication.</p>
+    </section>
+
+    <!-- Work -->
+    <section class="work" id="work" aria-label="Selected events">
+      <article class="case case--feature">
+        <div class="case__head">
+          <div class="case__intro">
+            <p class="meta">Client · Lagos 2025 · Accra 2026</p>
+            <h2 class="h-lg">Loveworld Trade &amp; Investment Forum</h2>
+          </div>
+          <div class="case__detail">
+            <p class="body">A two-day forum on enterprise, trade and investment.</p>
+            <p class="body">Our scope: full marketing ownership.</p>
+            <ul class="tags">
+              <li>Campaign strategy &amp; budget</li><li>Registration</li><li>PR &amp; press lists</li><li>Influencers</li>
+              <li>Email system &amp; templates</li><li>Brand &amp; email design guide</li><li>Event website</li>
+            </ul>
+          </div>
+        </div>
+        <img class="oval case__oval case__oval--wide" src="assets/img/loveworld.jpg" alt="Keynote at the Loveworld Trade and Investment Forum 2026 in Accra" />
+        <div class="case__results">
+          <div class="result-card">
+            <p class="meta">2025 and 2026 editions</p>
+            <dl class="result-card__stats">
+              <div><dt>3,700+</dt><dd>attendees, two editions</dd></div>
+              <div><dt>2M+</dt><dd>media impressions, 2025</dd></div>
+              <div><dt>20+</dt><dd>speakers, 2025</dd></div>
+              <div><dt>92%</dt><dd>experience rating, 2025</dd></div>
+            </dl>
+          </div>
+        </div>
+      </article>
+
+      <div class="work__columns">
+        <div class="work__col">
+          <article class="case">
+            <img class="oval case__oval" src="assets/img/moonshot.jpg" alt="Aerial view of the Moonshot by TechCabal venue in Lagos" />
+            <div class="case__body">
+              <p class="meta">In-house · Lagos · 2024 to 2026</p>
+              <h2 class="h-lg">Moonshot by TechCabal</h2>
+              <p class="body">Pan-African technology conference in Lagos. Three consecutive editions.</p>
+              <p class="body body--sm">Responsible for:</p>
+              <ul class="tags"><li>Registration strategy</li><li>Email marketing</li><li>Campaign strategy</li><li>Media and community partnerships</li></ul>
+            </div>
+            <div class="result-card">
+              <p class="meta">Three editions</p>
+              <dl class="result-card__stats result-card__stats--two">
+                <div><dt>16,500+</dt><dd>attendees across three editions</dd></div>
+                <div><dt>7,000+</dt><dd>attendees in 2026</dd></div>
+              </dl>
+            </div>
+          </article>
+          <p class="footnote work__note">TechCabal and Zikoko projects were delivered within in-house teams; responsibilities listed are Joshua's own.</p>
+        </div>
+        <div class="work__col">
+          <article class="case">
+            <img class="oval case__oval" src="assets/img/naira-life.jpg" alt="Audience facing the main stage at the Naira Life Conference 2026 in Lagos" />
+            <div class="case__body">
+              <p class="meta">In-house · Lagos · 2025 and 2026</p>
+              <h2 class="h-lg">Naira Life by Zikoko</h2>
+              <p class="body">Zikoko’s money event: a day of conversations on money, careers, business and economic mobility. 3,000+ attendees across two editions.</p>
+              <p class="body body--sm">Responsible for:</p>
+              <ul class="tags"><li>Registration</li><li>Email marketing</li><li>Media and community partnerships</li></ul>
+            </div>
+          </article>
+          <article class="case">
+            <img class="oval case__oval" src="assets/img/townhall.jpg" alt="Attendees at the Zikoko Citizen Townhall in Lagos" />
+            <div class="case__body">
+              <p class="meta">In-house · Lagos · 2025 and 2026</p>
+              <h2 class="h-lg">Zikoko Citizen Townhall</h2>
+              <p class="body">Zikoko Citizen’s flagship civic forum on young people’s role in democracy and governance.</p>
+              <p class="body body--sm">Responsible for:</p>
+              <ul class="tags"><li>Marketing team lead</li><li>Registration</li><li>Communications</li></ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="services dark" id="services" aria-labelledby="services-title">
+      <div class="services__top">
+        <div class="services__intro">
+          <p class="label">Services</p>
+          <h2 class="h-lg" id="services-title">The whole marketing workstream, with one accountable lead.</h2>
+          <p class="body">Take the full scope, or the parts your team needs. Audience acquisition sits at the centre of everything we do.</p>
+        </div>
+        <article class="tile tile--feature">
+          <p class="meta">01 · Core</p>
+          <div class="tile__text">
+            <h3 class="h-lg">Audience acquisition</h3>
+            <p class="body">Audience definition, registration and ticketing strategy, delegate recruitment, LinkedIn and social campaigns, community and ecosystem partnerships.</p>
+          </div>
+        </article>
+      </div>
+      <div class="services__grid">
+        <article class="tile"><p class="meta">02 · Paid media</p><div class="tile__text"><h3 class="h-md">Media buying</h3><p class="body">Paid campaigns on Meta, LinkedIn, Google and publisher networks, planned against registration targets and reported weekly.</p></div></article>
+        <article class="tile"><p class="meta">03 · Earned media</p><div class="tile__text"><h3 class="h-md">PR and press</h3><p class="body">Media relations, press releases, media partnerships, business influencers and coverage tracking across Nigerian and Ghanaian press.</p></div></article>
+        <article class="tile"><p class="meta">04 · Owned channels</p><div class="tile__text"><h3 class="h-md">Email and CRM</h3><p class="body">Registrant journeys, confirmations, countdowns and reminders built to turn sign-ups into people at the door.</p></div></article>
+        <article class="tile"><p class="meta">05 · Brand</p><div class="tile__text"><h3 class="h-md">Event identity and website</h3><p class="body">Event brand and campaign design systems, event websites, registration pages and email templates.</p></div></article>
+        <article class="tile"><p class="meta">06 · Content</p><div class="tile__text"><h3 class="h-md">Content and social</h3><p class="body">Event messaging, content strategy, social media management and inter-brand placements.</p></div></article>
+        <article class="tile"><p class="meta">07 · On the day</p><div class="tile__text"><h3 class="h-md">Onsite registration</h3><p class="body">Check-in coordination with your production team, attendee data capture, on-scene reporters and live coverage.</p></div></article>
+        <article class="tile tile--wide"><p class="meta">08 · After the event</p><div class="tile__text"><h3 class="h-md">Post-event reporting</h3><p class="body">Attendance and audience reports, post-event newsletters and content, and recommendations for the next edition.</p></div></article>
+      </div>
+    </section>
+
+    <!-- How we work -->
+    <section class="process" aria-labelledby="process-title">
+      <div class="process__head">
+        <p class="eyebrow">How we work</p>
+        <h2 class="h-xl" id="process-title">A countdown, not a guess.</h2>
+        <p class="body">Every engagement runs on fixed checkpoints counted back from event day, so you always know where the audience stands.</p>
+      </div>
+      <ol class="timeline">
+        <li class="step step--left"><span class="step__pill">T-90</span><div class="step__text"><h3 class="h-md">Brief.</h3><p class="body">Objectives, audience criteria, budget and approvals agreed in writing.</p></div></li>
+        <li class="step step--right"><span class="step__pill">T-60</span><div class="step__text"><h3 class="h-md">Launch.</h3><p class="body">Audience map, channel plan and partners approved. Campaigns go live.</p></div></li>
+        <li class="step step--left"><span class="step__pill">T-30</span><div class="step__text"><h3 class="h-md">Forecast.</h3><p class="body">On track, at risk or off track, with a recovery plan if needed.</p></div></li>
+        <li class="step step--right"><span class="step__pill">T-7</span><div class="step__text"><h3 class="h-md">Attendance drive.</h3><p class="body">Confirmations, reminders and the show-up programme.</p></div></li>
+        <li class="step step--left"><span class="step__pill">T-0</span><div class="step__text"><h3 class="h-md">Event day.</h3><p class="body">Onsite registration, data capture and live coverage.</p></div></li>
+        <li class="step step--right"><span class="step__pill">T+14</span><div class="step__text"><h3 class="h-md">Report.</h3><p class="body">Attendance, audience quality and next-edition recommendations.</p></div></li>
+      </ol>
+    </section>
+
+    <!-- Measure -->
+    <section class="measure" aria-labelledby="measure-title">
+      <p class="label">Measurement</p>
+      <h2 class="h-ml" id="measure-title">What we measure</h2>
+      <div class="card-row">
+        <article class="tile tile--light"><p class="meta">01 · Attendance</p><div class="tile__text"><h3 class="h-md">Show-up rate.</h3><p class="body">Registrations are easy. We report how many registrants actually walk through the door.</p></div></article>
+        <article class="tile tile--light"><p class="meta">02 · Quality</p><div class="tile__text"><h3 class="h-md">Audience match.</h3><p class="body">The share of attendees who fit the profile you agreed with us: sector, seniority, role.</p></div></article>
+        <article class="tile tile--light"><p class="meta">03 · Efficiency</p><div class="tile__text"><h3 class="h-md">Cost per qualified attendee.</h3><p class="body">What it cost to bring each right person into the room, not just each click.</p></div></article>
+      </div>
+    </section>
+
+    <!-- Who we work with -->
+    <section class="clients dark" aria-labelledby="clients-title">
+      <div class="section-head">
+        <p class="label">Clients</p>
+        <h2 class="h-lg" id="clients-title">Who we work with</h2>
+        <p class="body">Three kinds of teams bring us in. The brief changes; the job doesn't: fill the room with the right people.</p>
+      </div>
+      <div class="card-row">
+        <article class="tile tile--bone"><p class="meta">01 · Production partners</p><div class="tile__text"><h3 class="h-md">Event production companies.</h3><p class="body">We work under your brand or alongside it. You keep the client relationship and your margin; we deliver the audience.</p></div></article>
+        <article class="tile tile--bone"><p class="meta">02 · Organisers</p><div class="tile__text"><h3 class="h-md">Conference organisers.</h3><p class="body">Annual retainers for recurring conferences, with a campaign scoped for each edition.</p></div></article>
+        <article class="tile tile--bone"><p class="meta">03 · In-house teams</p><div class="tile__text"><h3 class="h-md">Corporate event teams.</h3><p class="body">For forums, summits and roundtables too important to leave to a stretched in-house team.</p></div></article>
+      </div>
+      <ul class="facts">
+        <li>Sectors: Technology · Finance · Trade &amp; investment · Civic</li>
+        <li>Delivered in: Nigeria · Ghana · Kenya</li>
+        <li>Event types: Free, invite-only and paid business events</li>
       </ul>
     </section>
 
-    <section class="section bg-ink on-dark" aria-label="Joshua’s campaigns in numbers">
-      <div class="wrap numbers">
-        <div class="numbers__grid">
-          <div class="numbers__item"><p class="t-display-l" data-count="23000" data-suffix="+">23,000+</p><p>Attendees</p></div>
-          <div class="numbers__item"><p class="t-display-l" data-count="13" data-suffix="+">13+</p><p>Business events since 2023</p></div>
-          <div class="numbers__item"><p class="t-display-l" data-count="4">4</p><p>African cities</p></div>
-          <div class="numbers__item"><p class="t-display-l" data-count="50" data-suffix="+">50+</p><p>Media partners</p></div>
-        </div>
-        <p class="t-body-s numbers__note">Cumulative across campaigns Joshua led or delivered between 2023 and 2026, as an independent consultant and in-house.</p>
+    <!-- Brands -->
+    <section class="brands" aria-labelledby="brands-title">
+      <div class="brands__intro">
+        <p class="label">Partners</p>
+        <h2 class="h-lg" id="brands-title">Brands and partners</h2>
       </div>
-    </section>
-
-    <section class="section" aria-labelledby="what-title">
-      <div class="wrap">
-        <div class="sec-head sec-head--center">
-          <h2 class="t-display-l" id="what-title" style="max-width:1100px">We fill rooms with the people<br class="br-d" /> they were built for.</h2>
-          <p class="t-body-l t-lead measure">We plan, launch and run the full marketing workstream for event producers, conference organisers and corporate teams.</p>
+      <div class="brands__ovals">
+        <div class="brand-oval brand-oval--1">
+          <img src="assets/img/partners-clients.jpg" alt="" />
+          <div class="brand-oval__text"><p class="meta">Clients</p><ul><li>Loveworld</li><li>Element 8</li><li>TuneUp Productions</li></ul></div>
         </div>
-        <ul class="tiles">
-          <li><a class="tile bg-lime" href="services.html#core"><h3 class="t-heading">Audience</h3><p>Who the room is for, the registration path, and the delegates your sponsors expect.</p><svg viewBox="0 0 72 72" fill="none" stroke="#1E1E1E" stroke-width="1.5" aria-hidden="true"><path d="M22.5 37.125C28.0919 37.125 32.625 32.5919 32.625 27C32.625 21.4081 28.0919 16.875 22.5 16.875C16.9081 16.875 12.375 21.4081 12.375 27C12.375 32.5919 16.9081 37.125 22.5 37.125Z"/><path d="M49.5 37.125C55.0919 37.125 59.625 32.5919 59.625 27C59.625 21.4081 55.0919 16.875 49.5 16.875C43.9081 16.875 39.375 21.4081 39.375 27C39.375 32.5919 43.9081 37.125 49.5 37.125Z"/><path d="M6.75 58.5C9 48.375 15.75 42.75 22.5 42.75C29.25 42.75 36 48.375 38.25 58.5M33.75 58.5C36 48.375 42.75 42.75 49.5 42.75C56.25 42.75 63 48.375 65.25 58.5"/></svg><span class="tile__more">Learn more <span aria-hidden="true">→</span></span></a></li>
-          <li><a class="tile bg-pink" href="services.html#supporting"><h3 class="t-heading">Campaigns</h3><p>Paid, email, partners and press, tuned weekly to registrations.</p><svg viewBox="0 0 72 72" fill="none" stroke="#1E1E1E" stroke-width="1.5" aria-hidden="true"><path d="M11.25 29.25V42.75H20.25L40.5 56.25V15.75L20.25 29.25H11.25Z" stroke-linejoin="round"/><path d="M49.5 27C52.875 29.25 54 32.625 54 36C54 39.375 52.875 42.75 49.5 45M56.25 20.25C61.875 24.75 64.125 30.375 64.125 36C64.125 41.625 61.875 47.25 56.25 51.75"/></svg><span class="tile__more">Learn more <span aria-hidden="true">→</span></span></a></li>
-          <li><a class="tile bg-lilac" href="services.html#supporting"><h3 class="t-heading">Content</h3><p>Event identity, websites, content and the email journeys that turn sign-ups into show-ups.</p><svg viewBox="0 0 72 72" fill="none" stroke="#1E1E1E" stroke-width="1.5" aria-hidden="true"><path d="M59.625 15.75H12.375C10.511 15.75 9 17.261 9 19.125V52.875C9 54.739 10.511 56.25 12.375 56.25H59.625C61.489 56.25 63 54.739 63 52.875V19.125C63 17.261 61.489 15.75 59.625 15.75Z"/><path d="M31.5 28.125V43.875L45 36L31.5 28.125Z" stroke-linejoin="round"/></svg><span class="tile__more">Learn more <span aria-hidden="true">→</span></span></a></li>
-          <li><a class="tile bg-sun" href="services.html#supporting"><h3 class="t-heading">Registration</h3><p>Check-in, attendee data capture and live coverage then the report for next edition.</p><svg viewBox="0 0 72 72" fill="none" stroke="#1E1E1E" stroke-width="1.5" aria-hidden="true"><path d="M9 20.25H63V30.375C61.5082 30.375 60.0774 30.9676 59.0225 32.0225C57.9676 33.0774 57.375 34.5082 57.375 36C57.375 37.4918 57.9676 38.9226 59.0225 39.9775C60.0774 41.0324 61.5082 41.625 63 41.625V51.75H9V41.625C10.4918 41.625 11.9226 41.0324 12.9775 39.9775C14.0324 38.9226 14.625 37.4918 14.625 36C14.625 34.5082 14.0324 33.0774 12.9775 32.0225C11.9226 30.9676 10.4918 30.375 9 30.375V20.25Z" stroke-linejoin="round"/><path d="M45 22.5V49.5" stroke-dasharray="3 3"/></svg><span class="tile__more">Learn more <span aria-hidden="true">→</span></span></a></li>
-        </ul>
-        <div class="center"><a class="link" href="services.html">See what we do <span aria-hidden="true">→</span></a></div>
-      </div>
-    </section>
-
-    <section class="section" aria-labelledby="why-title">
-      <div class="wrap why">
-        <div>
-          <h2 class="t-display-m" id="why-title">Why event teams<br />stay with us</h2>
-          <ul class="why__list">
-            <li><h3 class="t-heading">Rooms that match the brief</h3><p>We count the right people, not just bodies.</p></li>
-            <li><h3 class="t-heading">One plan, weekly numbers</h3></li>
-            <li><h3 class="t-heading">Marketing and doors, one team</h3></li>
-            <li><h3 class="t-heading">Built for African business events</h3></li>
-          </ul>
+        <div class="brand-oval brand-oval--2">
+          <img src="assets/img/partners-inhouse.jpg" alt="" />
+          <div class="brand-oval__text"><p class="meta">In-house event teams</p><ul><li>TechCabal</li><li>Zikoko</li></ul></div>
         </div>
-        <div class="comp why-visual" data-comp>
-          <div class="comp__stage">
-            <div class="wv-block" data-pop></div>
-            <div class="wv-photo photo" data-pop><picture><source type="image/webp" srcset="assets/img/r/stock-roundtable-480.webp 480w, assets/img/r/stock-roundtable-800.webp 800w, assets/img/r/stock-roundtable-1200.webp 1200w" sizes="(max-width: 720px) 85vw, 480px" /><img src="assets/img/r/stock-roundtable-1200.jpg" alt="Business leaders in a roundtable discussion at a table" width="480" height="340" loading="lazy" decoding="async" /></picture></div>
-          </div>
+        <div class="brand-oval brand-oval--3">
+          <img src="assets/img/partners-media.jpg" alt="" />
+          <div class="brand-oval__text"><p class="meta">Media partners</p><ul><li>Pulse Ghana</li><li>Arise TV</li><li>Punch</li><li>BusinessDay</li></ul></div>
         </div>
       </div>
     </section>
 
-    <section class="section bg-white" aria-labelledby="rooms-title">
-      <div class="wrap">
-        <div class="sec-head" style="margin-bottom:48px">
-          <h2 class="t-display-l" id="rooms-title">Recent work</h2>
-          <ul class="legend" aria-label="Service colours">
-            <li style="--dot:var(--lime)">Audience</li><li style="--dot:var(--pink)">Campaigns</li><li style="--dot:var(--lilac)">Content</li><li style="--dot:var(--sun)">Registration</li>
-          </ul>
+    <!-- Leadership -->
+    <section class="leadership dark" id="leadership" aria-labelledby="leadership-title">
+      <h2 class="leadership__title" id="leadership-title">Leadership</h2>
+      <div class="leadership__body">
+        <img class="oval leadership__photo" src="assets/img/founder.jpg" alt="Joshua Adesegun, founder of Angle Zero" />
+        <div class="leadership__text">
+          <h3 class="h-xl-name">Joshua Adesegun</h3>
+          <p class="leadership__role">Founder &amp; Principal</p>
+          <p class="body body--lg">Joshua has spent three years marketing business events for technology, finance, trade and civic audiences across Africa: as an independent consultant to clients such as Loveworld, and in-house on the growth team at TechCabal and Zikoko. His background spans performance and email marketing, brand strategy, user acquisition and marketing operations across multiple industries, and he holds an MBA in Marketing.</p>
+          <p class="body body--lg">He is the accountable lead on every Angle Zero engagement, from the first brief to the post-event report, working with a vetted network of specialists in campaigns, PR, content, design, web development, registration, onsite operations and analytics.</p>
         </div>
-        <ul class="rooms">
-          <li><a class="room" href="events.html#loveworld">
-            <div class="room__photo"><picture><source type="image/webp" srcset="assets/img/r/card-loveworld-480.webp 480w, assets/img/r/card-loveworld-800.webp 800w, assets/img/r/card-loveworld-1200.webp 1200w" sizes="(max-width: 720px) 88px, 120px" /><img src="assets/img/r/card-loveworld-1200.jpg" alt="" width="120" height="80" loading="lazy" decoding="async" /></picture></div>
-            <div class="room__name"><h3 class="t-heading">Loveworld Trade &amp; Investment Forum</h3><p class="t-caption">Lagos 2025 · Accra 2026 · Client</p></div>
-            <ul class="tags room__tags" aria-label="Scope"><li class="tag tag--audience">Audience</li><li class="tag tag--campaigns">Campaigns</li><li class="tag tag--content">Content</li><li class="tag tag--registration">Registration</li></ul>
-            <p class="room__result">3,700+ attendees, two editions</p>
-            <span class="room__arrow" aria-hidden="true">→</span>
-          </a></li><li><a class="room" href="events.html#moonshot">
-            <div class="room__photo"><picture><source type="image/webp" srcset="assets/img/r/card-moonshot-480.webp 480w, assets/img/r/card-moonshot-800.webp 800w, assets/img/r/card-moonshot-808.webp 808w" sizes="(max-width: 720px) 88px, 120px" /><img src="assets/img/r/card-moonshot-808.jpg" alt="" width="120" height="80" loading="lazy" decoding="async" /></picture></div>
-            <div class="room__name"><h3 class="t-heading">Moonshot by TechCabal</h3><p class="t-caption">Lagos · 2024 to 2026 · In-house</p></div>
-            <ul class="tags room__tags" aria-label="Scope"><li class="tag tag--audience">Audience</li><li class="tag tag--content">Content</li><li class="tag tag--registration">Registration</li></ul>
-            <p class="room__result">16,500+ attendees, three editions</p>
-            <span class="room__arrow" aria-hidden="true">→</span>
-          </a></li><li><a class="room" href="events.html#naira-life">
-            <div class="room__photo"><picture><source type="image/webp" srcset="assets/img/r/card-naira-life-480.webp 480w, assets/img/r/card-naira-life-800.webp 800w, assets/img/r/card-naira-life-1024.webp 1024w" sizes="(max-width: 720px) 88px, 120px" /><img src="assets/img/r/card-naira-life-1024.jpg" alt="" width="120" height="80" loading="lazy" decoding="async" /></picture></div>
-            <div class="room__name"><h3 class="t-heading">Naira Life by Zikoko</h3><p class="t-caption">Lagos · 2025 and 2026 · In-house</p></div>
-            <ul class="tags room__tags" aria-label="Scope"><li class="tag tag--audience">Audience</li><li class="tag tag--content">Content</li><li class="tag tag--registration">Registration</li></ul>
-            <p class="room__result">3,000+ attendees, two editions</p>
-            <span class="room__arrow" aria-hidden="true">→</span>
-          </a></li><li><a class="room" href="events.html#townhall">
-            <div class="room__photo"><picture><source type="image/webp" srcset="assets/img/r/card-townhall-480.webp 480w, assets/img/r/card-townhall-800.webp 800w, assets/img/r/card-townhall-859.webp 859w" sizes="(max-width: 720px) 88px, 120px" /><img src="assets/img/r/card-townhall-859.jpg" alt="" width="120" height="80" loading="lazy" decoding="async" /></picture></div>
-            <div class="room__name"><h3 class="t-heading">Zikoko Citizen Townhall</h3><p class="t-caption">Lagos · 2025 and 2026 · In-house</p></div>
-            <ul class="tags room__tags" aria-label="Scope"><li class="tag tag--audience">Audience</li><li class="tag tag--campaigns">Campaigns</li><li class="tag tag--content">Content</li><li class="tag tag--registration">Registration</li></ul>
-            <p class="room__result">Civic forum</p>
-            <span class="room__arrow" aria-hidden="true">→</span>
-          </a></li>
-        </ul>
       </div>
     </section>
 
-    <section class="section bg-white" aria-labelledby="measure-title">
-      <div class="wrap">
-        <div class="sec-head"><div class="sec-head__title"><h2 class="t-display-l" id="measure-title">What we measure.</h2></div></div>
-        <ol class="cards-3">
-          <li class="ccard bg-sun"><h3 class="t-heading">Show-up rate.</h3><p class="t-body-l">How many registrants actually walk through the door.</p></li>
-          <li class="ccard bg-lime"><h3 class="t-heading">Audience match.</h3><p class="t-body-l">The share of attendees who fit the profile you agreed with us.</p></li>
-          <li class="ccard bg-pink"><h3 class="t-heading">Cost per qualified attendee.</h3><p class="t-body-l">What it cost to bring each right person into the room.</p></li>
-        </ol>
-      </div>
-    </section>
-
-    <section class="cta bg-ink on-dark" aria-labelledby="cta-title">
-      <div class="cta__stamp cta__stamp--a stamp-shadow" aria-hidden="true"><div class="stamp"><picture><source type="image/webp" srcset="assets/img/r/stock-question-480.webp 480w, assets/img/r/stock-question-800.webp 800w, assets/img/r/stock-question-1093.webp 1093w" sizes="220px" /><img src="assets/img/r/stock-question-1093.jpg" alt="" loading="lazy" decoding="async" /></picture></div></div>
-      <div class="cta__stamp cta__stamp--b stamp-shadow" aria-hidden="true"><div class="stamp"><picture><source type="image/webp" srcset="assets/img/r/stock-delegates-480.webp 480w, assets/img/r/stock-delegates-800.webp 800w, assets/img/r/stock-delegates-1200.webp 1200w" sizes="220px" /><img src="assets/img/r/stock-delegates-1200.jpg" alt="" loading="lazy" decoding="async" /></picture></div></div>
-      <div class="wrap cta__inner">
-        <div class="cta__bars" aria-hidden="true"><span class="bg-lime"></span><span class="bg-pink"></span><span class="bg-lilac"></span><span class="bg-sun"></span></div>
-        <h2 class="t-display-xl" id="cta-title">Ready when<br class="br-d" /> your event is.</h2>
-        <p class="t-body-l t-lead">Tell us the date, the room and who should be in it.</p>
-        <div class="btn-row btn-row--center">
-          <a class="btn btn--light" href="contact.html">Start a brief</a>
-          <a class="btn btn--secondary" href="events.html">See our work</a>
-        </div>
+    <!-- CTA -->
+    <section class="cta" id="contact" aria-labelledby="cta-title">
+      <p class="eyebrow eyebrow--left">Event marketing for business events · Africa</p>
+      <h2 class="h-xl cta__title" id="cta-title">Producing a business event in the next six months?</h2>
+      <p class="body">Send us the brief. We'll come back within two working days with an audience plan and a scope.</p>
+      <div class="btn-group">
+        <a class="btn btn--magenta" href="mailto:hello@anglezero.co">[hello@anglezero.co]</a>
+        <a class="btn btn--plum" href="#contact">Book a call</a>
+        <a class="btn-circle btn-circle--plum" href="mailto:hello@anglezero.co" aria-label="Email Angle Zero">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" /></svg>
+        </a>
       </div>
     </section>
   </main>
 
+  <!-- Footer -->
   <footer class="footer">
-    <div class="footer__top">
-      <div class="footer__brand">
-        <img src="assets/brand/wordmark.svg" alt="Angle Zero" width="211" height="58" loading="lazy" />
-        <p>Marketing and on-site ticketing for conferences, forums, summits and roundtables.</p>
-      </div>
-      <div class="footer__cols">
-        <nav class="footer__col" aria-label="Footer">
-          <p class="t-caption">Explore</p>
-          <a href="index.html">Home</a><a href="services.html">Services</a><a href="about.html">About</a><a href="events.html">Events</a><a href="contact.html">Contact</a>
-        </nav>
-        <div class="footer__col">
-          <p class="t-caption">Contact</p>
-          <a href="mailto:hello@anglezero.co">[hello@anglezero.co]</a>
-          <a href="mailto:hello@anglezero.co?subject=Book%20a%20call">Book a call</a>
-        </div>
-      </div>
+    <div class="footer__logo" aria-hidden="true">
+      <img class="footer__mark" src="assets/brand/mark.svg" alt="" />
+      <img class="footer__wordmark" src="assets/brand/wordmark.svg" alt="" />
     </div>
-    <div class="footer__bottom t-caption">
-      <p>© 2026 Angle Zero</p>
-      <a href="#main" data-top>Back to top <span aria-hidden="true">↑</span></a>
-    </div>
+    <p class="footer__bar">Angle Zero · Lagos, Nigeria · Working across Africa · © 2026 Angle Zero</p>
   </footer>
 
-  <script src="main.js?v=8" defer></script>
+  <script src="main.js" defer></script>
 </body>
 </html>
