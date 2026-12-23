@@ -566,6 +566,7 @@ main { overflow-x: clip; }
 @media (max-width: 720px) { .feature__photo { height: auto; } .feature__photo > .photo { height: 300px; } .feature__scope { position: static; margin-top: 16px; padding: 0; background: none; } .stats--4 { grid-template-columns: 1fr 1fr; } }
 .feature__photo { overflow: visible; }
 .feature__photo img { border-radius: var(--radius); }
+#loveworld .feature__photo img { object-position: 50% 0; } /* keep the keynote slide title in frame */
 
 .split { display: grid; grid-template-columns: 640px 1fr; gap: 56px; align-items: center; }
 .split .photo { height: 440px; }
